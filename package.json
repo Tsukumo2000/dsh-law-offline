@@ -1,0 +1,24 @@
+{
+  "name": "dsh-law-offline",
+  "description": "DeepSeek Harness 法律顾问插件（离线版）：基于本地法律知识库（民法典/劳动合同法/消保法/劳动法，1528 条条款结构）的「法律顾问」Agent preset，面向普通人提供法律咨询。条款编号与章节结构来自国家法律法规数据库官方数据；条文要点为模型生成摘要，非法条原文。",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "assets/skills/**/*",
+    "data/law.db",
+    "tools/query_law.py",
+    "scripts/postinstall.js",
+    "README.md"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "keywords": ["deepseek-harness", "dsh", "plugin", "legal", "law", "offline", "法律", "法律顾问"]
+}
